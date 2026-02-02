@@ -1,0 +1,11 @@
+# Core libraries
+numpy>=1.23.0
+opencv-python>=4.7.0
+matplotlib>=3.7.0
+webcolors>=1.12
+
+# Optional but recommended for Jupyter/analysis
+jupyterlab>=4.0.0
+
+# For type hints (optional)
+typing-extensions>=4.0.0
